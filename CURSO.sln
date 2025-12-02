@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32228.343
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{159641D6-6404-4A2A-AE62-294DE0FE8301}") = "CURSO", "CURSO\CURSO.dtproj", "{6BD81FC0-BF3A-4EFB-A472-35AB3B1429C1}"
+EndProject
+Project("{159641D6-6404-4A2A-AE62-294DE0FE8301}") = "CURSO_DataFlow", "DataFlow\CURSO_DataFlow.dtproj", "{783B8888-6856-40A1-920E-D3F4AE9A1787}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6BD81FC0-BF3A-4EFB-A472-35AB3B1429C1}.Development|Default.ActiveCfg = Development
+		{6BD81FC0-BF3A-4EFB-A472-35AB3B1429C1}.Development|Default.Build.0 = Development
+		{783B8888-6856-40A1-920E-D3F4AE9A1787}.Development|Default.ActiveCfg = Development
+		{783B8888-6856-40A1-920E-D3F4AE9A1787}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8D9A3D61-C756-4E24-AC22-CA7A5B8B64E1}
+	EndGlobalSection
+EndGlobal
